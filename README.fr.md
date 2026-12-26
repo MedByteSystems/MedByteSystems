@@ -1,6 +1,6 @@
 # Mohammed Mouhajer
 
-**IA générative & Data Engineering | LLM, RAG et agents IA**
+**IA générative et automatisation | LLM, RAG, agents IA et Data Engineering**
 
 Casablanca, Maroc · [LinkedIn](https://www.linkedin.com/in/mohammed-mouhajer-48053b2a8/) · [mouhajermed02@gmail.com](mailto:mouhajermed02@gmail.com) · [English](https://github.com/MedByteSystems)
 
@@ -47,23 +47,23 @@ J’ai développé des interfaces React et des API REST avec Laravel pour gérer
 
 ## Projets techniques
 
-### TenderGuard AI · Pré-contrôle des dossiers d’appels d’offres
+### TenderGuard AI · Système RAG d’audit et de pré-contrôle des appels d’offres
 
-Pour vérifier un dossier, il faut retrouver le justificatif correspondant à chaque exigence du règlement de consultation. J’ai développé un système RAG qui extrait le texte des fichiers PDF et Word, applique l’OCR aux pièces scannées et recherche les passages pertinents avec LangChain et Qdrant.
+Pour faciliter la revue d’un dossier, j’ai associé la recherche de clauses avec LangChain et Qdrant à des contrôles explicites sur les justificatifs et les montants. Le préparateur peut corriger une pièce, puis le validateur compare les versions et consulte les extraits d’origine.
 
-Sur un dossier de test, le système a signalé **quatre non-conformités critiques**, dont un écart de **700 MAD** sur le montant déclaré.
+Sur un dossier de test, le système a signalé **quatre non-conformités critiques**, dont un écart de **700 MAD**.
 
-### Assistant multi-agents pour le diagnostic Windows
+### [ARI · Assistant multi-agents pour le diagnostic Windows](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT)
 
-Des agents orchestrés avec LangGraph analysent les données système et réseau. Le service Python et FastAPI transmet leurs observations à un LLM qui propose des vérifications ciblées. **Le technicien valide chaque action avant son exécution.**
+J’ai orchestré avec LangGraph des agents qui analysent les données système et réseau. L’API FastAPI présente les éléments du diagnostic au technicien, qui valide chaque intervention. En cas d’indisponibilité des API distantes, un modèle local via Ollama peut prendre le relais.
 
-Pour tester la continuité du diagnostic, j’ai simulé une panne des API distantes et vérifié le basculement automatique vers un modèle local avec Ollama.
+[Examiner les dix scénarios de diagnostic](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT/blob/main/AIMS/evaluation.py) · [Voir le test de basculement simulé](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT/blob/main/AIMS/test_routage_relais.py)
 
-### Data Lakehouse · Prévision des flux de vélos en libre-service
+### SmartBike · Plateforme Data Lakehouse & Prédiction de Flux en Temps Réel
 
-Pour anticiper la saturation ou la pénurie de vélos en station, j’ai combiné les historiques de trajets et les variations de disponibilité transmises en temps réel par MySQL, Debezium et Kafka. Spark traite les données dans Delta Lake. Airflow orchestre les traitements et Great Expectations contrôle la qualité des données.
+J’ai combiné les historiques de trajets avec les variations de disponibilité transmises par MySQL, Debezium et Kafka. Spark traite ces données dans Delta Lake, Airflow orchestre les traitements et Great Expectations contrôle leur qualité.
 
-Un modèle Random Forest entraîné avec Spark MLlib prévoit les flux **à 30 minutes**. MLflow suit les expérimentations et Streamlit affiche les transferts de vélos recommandés.
+Un modèle Random Forest sous Spark MLlib prévoit les flux **à 30 minutes**. MLflow suit les expérimentations et Streamlit affiche les transferts recommandés.
 
 ### [RAG Scholar · Assistant de révision sur PDF](https://github.com/MedByteSystems/Rag-learning-assistant)
 
