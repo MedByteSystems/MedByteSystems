@@ -47,11 +47,13 @@ J’ai développé des interfaces React et des API REST avec Laravel pour gérer
 
 ## Projets techniques
 
-### TenderGuard AI · Système RAG d’audit et de pré-contrôle des appels d’offres
+### [TenderGuard AI · Système RAG d’audit et de pré-contrôle des appels d’offres](https://github.com/MedByteSystems/TenderGuard-AI)
 
 Pour faciliter la revue d’un dossier, j’ai associé la recherche de clauses avec LangChain et Qdrant à des contrôles explicites sur les justificatifs et les montants. Le préparateur peut corriger une pièce, puis le validateur compare les versions et consulte les extraits d’origine.
 
 Sur un dossier de test, le système a signalé **quatre non-conformités critiques**, dont un écart de **700 MAD**.
+
+[Reproduire l’écart de 700 MAD sur un document Word fictif](https://github.com/MedByteSystems/TenderGuard-AI/blob/main/test_review.py) · [Guide de prise en main](https://github.com/MedByteSystems/TenderGuard-AI/blob/main/GUIDE.fr.md)
 
 ### [ARI · Assistant multi-agents pour le diagnostic Windows](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT)
 
@@ -59,11 +61,13 @@ J’ai orchestré avec LangGraph des agents qui analysent les données système 
 
 [Examiner les dix scénarios de diagnostic](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT/blob/main/AIMS/evaluation.py) · [Voir le test de basculement simulé](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT/blob/main/AIMS/test_routage_relais.py)
 
-### SmartBike · Plateforme Data Lakehouse & Prédiction de Flux en Temps Réel
+### [SmartBike · Plateforme Data Lakehouse & Prédiction de Flux en Temps Réel](https://github.com/MedByteSystems/SmartBike-Lakehouse)
 
 J’ai combiné les historiques de trajets avec les variations de disponibilité transmises par MySQL, Debezium et Kafka. Spark traite ces données dans Delta Lake, Airflow orchestre les traitements et Great Expectations contrôle leur qualité.
 
 Un modèle Random Forest sous Spark MLlib prévoit les flux **à 30 minutes**. MLflow suit les expérimentations et Streamlit affiche les transferts recommandés.
+
+[Voir les résultats de la moyenne historique sur 78 277 trajets synthétiques](https://github.com/MedByteSystems/SmartBike-Lakehouse/blob/main/docs/baseline_demo.json) · [Examiner le modèle Spark MLlib](https://github.com/MedByteSystems/SmartBike-Lakehouse/blob/main/src/batch.py)
 
 ### [RAG Scholar · Assistant de révision sur PDF](https://github.com/MedByteSystems/Rag-learning-assistant)
 
