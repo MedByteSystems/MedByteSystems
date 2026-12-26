@@ -10,11 +10,13 @@ I’m a final-year engineering student at **EMSI Casablanca** specializing in AI
 
 ## Engineering projects
 
-### TenderGuard AI · Document review for tenders
+### [TenderGuard AI · Document review for tenders](https://github.com/MedByteSystems/TenderGuard-AI)
 
 I paired clause retrieval in LangChain and Qdrant with explicit checks on supporting documents and financial totals. Reviewers can trace findings to the source and compare revisions before approval.
 
 A test submission surfaced **four critical issues**, including a **700 MAD** discrepancy.
+
+[Reproduce the 700 MAD discrepancy in a synthetic Word file](https://github.com/MedByteSystems/TenderGuard-AI/blob/main/test_review.py) · [Source retrieval](https://github.com/MedByteSystems/TenderGuard-AI/blob/main/backend/recherche.py)
 
 ### [ARI · Windows diagnostics with human approval](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT)
 
@@ -22,9 +24,11 @@ I used FastAPI and LangGraph to coordinate agents that analyze system and networ
 
 [Explore ten diagnostic scenarios](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT/blob/main/AIMS/evaluation.py) · [Inspect the simulated failover test](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT/blob/main/AIMS/test_routage_relais.py)
 
-### SmartBike · Forecasting bike station demand
+### [SmartBike · Forecasting bike station demand](https://github.com/MedByteSystems/SmartBike-Lakehouse)
 
 I combined station updates from MySQL, Debezium and Kafka with historical trips in Spark and Delta Lake. A Spark MLlib Random Forest forecasts net flow **30 minutes ahead**. Operators review suggested transfers in Streamlit. Airflow orchestrates the pipeline, Great Expectations checks data quality and MLflow tracks experiments.
+
+[View the historical mean benchmark on 78,277 synthetic trips](https://github.com/MedByteSystems/SmartBike-Lakehouse/blob/main/docs/baseline_demo.json) · [Inspect the Spark MLlib model](https://github.com/MedByteSystems/SmartBike-Lakehouse/blob/main/src/batch.py)
 
 ## Explore the code
 
