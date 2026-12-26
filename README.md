@@ -1,103 +1,39 @@
 # Mohammed Mouhajer
 
-### Engineering Student — Data Engineering & Data Analytics
+**Generative AI & Data Engineering** · Casablanca, Morocco
 
-**IADC · EMSI Casablanca**
+[LinkedIn](https://www.linkedin.com/in/mohammed-mouhajer-48053b2a8/) · [Email](mailto:mouhajermed02@gmail.com)
 
-Engineering student specializing in **Data Engineering, Data Analytics and Business Intelligence**, with complementary experience in **Machine Learning, LLM, RAG and AI Agents**.
+I build AI agents and document search tools in Python. I also use SQL and Python to automate data quality checks. You can [inspect how RAG Scholar cites PDF pages](https://github.com/MedByteSystems/Rag-learning-assistant) or [trace sales data from CSV files to Power BI](https://github.com/MedByteSystems/Enterprise-operational-data-intelligence-platform).
 
-Currently seeking a **6-month PFE internship starting mid-February 2027**, with a focus on **Data Engineering, Data Analytics and BI**.
+I’m a final-year engineering student at **EMSI Casablanca**, specializing in AI, Data and Cloud. I’m available for a **six-month engineering internship (PFE) starting in March 2027**.
 
----
+## Generative AI and automation
 
-## Focus
+### TenderGuard AI · Checking tender submissions
 
-**Data Engineering** · **Data Warehousing** · **Business Intelligence** · **Data Analytics** · **Machine Learning** · **Generative AI**
+I built a retrieval-augmented generation (RAG) pipeline that matches tender requirements to supporting documents. It extracts text from PDF and Word files, runs OCR on scanned pages and retrieves relevant passages with LangChain and Qdrant.
 
----
+In a test submission, TenderGuard flagged **four critical issues**, including a **700 MAD** discrepancy in the declared amount.
 
-## Technical Stack
+### [RAG Scholar](https://github.com/MedByteSystems/Rag-learning-assistant)
 
-### Data Engineering
-Python · SQL · Pandas · NumPy · ETL/ELT · Data Pipelines · Data Warehouse · Data Quality
+This local assistant answers questions about course PDFs and cites the file and page. It routes requests to specialized agents, runs language models locally with Ollama and retrieves passages from ChromaDB.
 
-### Data Analytics & BI
-Power BI · DAX · Data Visualization · EDA · KPI · Reporting
+[See a sample answer](https://github.com/MedByteSystems/Rag-learning-assistant/blob/main/rag-learning-assistant/docs/images/rag-answer.png) · [Architecture and setup](https://github.com/MedByteSystems/Rag-learning-assistant/tree/main/rag-learning-assistant#readme)
 
-### Machine Learning & AI
-Scikit-learn · Feature Engineering · Model Evaluation · Forecasting · Time Series · Deep Learning
+### Windows diagnostics · AI agents with human approval
 
-### LLM & Generative AI
-LLM · RAG · Embeddings · AI Agents · LlamaIndex · Ollama
+I used FastAPI and LangGraph to coordinate agents that analyze system and network data and recommend diagnostic steps. A technician must approve each action before it runs. I simulated a remote API outage to verify that the application switches to a local LLM through Ollama.
 
-### Databases
-PostgreSQL · MongoDB · Neo4j · Cypher
+## Data engineering and machine learning
 
-### DevOps & Tools
-Docker · Git · GitHub · Linux
+### [EODIP](https://github.com/MedByteSystems/Enterprise-operational-data-intelligence-platform)
 
----
+During my Data Engineering internship at **PERFECT IPP**, I automated ingestion from six CSV files into PostgreSQL. The pipeline checks for duplicates, missing values and invalid references. The cleaned synthetic dataset contains **98,315 sales** and **19,646 purchases**. A Power BI dashboard tracks seven indicators, including late deliveries.
 
-## Featured Projects
+[Python pipeline](https://github.com/MedByteSystems/Enterprise-operational-data-intelligence-platform/blob/main/run_pipeline.py) · [Validation checks](https://github.com/MedByteSystems/Enterprise-operational-data-intelligence-platform/blob/main/src/validation/validate_pipeline.py) · [Power BI dashboard](https://github.com/MedByteSystems/Enterprise-operational-data-intelligence-platform/blob/main/docs/images/EODIP_Sales_SupplyChain_Dashboard.png.png)
 
-### [EODIP — Enterprise Operational Data Intelligence Platform](https://github.com/MedByteSystems/enterprise-operational-data-intelligence-platform)
+### Bike sharing · Forecasting station demand
 
-End-to-end **Data Engineering and Business Intelligence** platform for **Supply Chain, Procurement, Sales and Decision Intelligence**.
-
-**Python · Pandas · SQL · PostgreSQL · Data Warehouse · Power BI · Docker**
-
-- RAW / STAGING / DWH / BI architecture
-- Star Schema with analytical dimensions and fact tables
-- Data Quality rules and pipeline validation
-- Python pipeline automation
-- Power BI dashboard with KPI analysis
-
-### [RAG Scholar — Multi-Agent Learning Assistant](https://github.com/MedByteSystems/Rag-learning-assistant/tree/main/rag-learning-assistant)
-
-Local-first RAG application for interactive learning from PDF courses using a multi-agent architecture.
-
-**Python · FastAPI · Ollama · ChromaDB · PyMuPDF · RAG · AI Agents**
-
-- PDF ingestion, chunking and page-aware metadata
-- Vector retrieval with local embeddings
-- Router, RAG, Memory and General agents
-- Grounded answers with source file and page information
-- Summary and interactive quiz generation
-
-### Knowledge Graph for Tax Intelligence
-
-Knowledge graph platform built from public tax documents for entity, relation and semantic exploration.
-
-**Python · Neo4j · Cypher · LLM**
-
-- Knowledge graph construction from public tax documents
-- Entity and relation extraction
-- Semantic exploration using Cypher queries
-
-### Tax Revenue Forecasting
-
-Time-series analysis and predictive modeling for **IR / IS / VAT** revenue forecasting.
-
-**Python · Pandas · Scikit-learn · Forecasting · Time Series**
-
-- Historical data analysis and time-series preparation
-- Feature engineering and predictive modeling
-- Forecast evaluation and comparison
-
----
-
-## Education
-
-**Engineering Degree — AI, Data & Cloud (IADC)**  
-EMSI Casablanca
-
-**Specialized Technician — Full-Stack Development**  
-ISGI Casablanca
-
----
-
-## Contact
-
-📧 mouhajermed02@gmail.com
-
-📍 Casablanca, Morocco
+I combined live availability updates from MySQL, Debezium and Kafka with historical trips in Spark and Delta Lake. A Random Forest model trained with Spark MLlib forecasts bike flows **30 minutes ahead** so operators can plan transfers before stations fill up or run out of bikes. Airflow orchestrates the pipeline, Great Expectations checks the data and MLflow tracks experiments.
