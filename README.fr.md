@@ -8,24 +8,51 @@ Casablanca, Maroc · [LinkedIn](https://www.linkedin.com/in/mohammed-mouhajer-48
 
 ## Profil
 
-Élève ingénieur en dernière année à l’EMSI Casablanca, spécialisé en intelligence artificielle, data et cloud, je développe en Python des applications qui combinent recherche documentaire, modèles de langage et automatisation. Je travaille aussi sur la qualité des données, de leur collecte à leur exploitation dans des modèles prédictifs et des tableaux de bord.
+Je suis élève ingénieur en dernière année à l’EMSI Casablanca, spécialisé en intelligence artificielle, data et cloud. Je développe en Python des applications qui aident leurs utilisateurs à retrouver une preuve, vérifier un calcul ou décider d’une intervention. Je m’intéresse particulièrement aux systèmes qui associent modèles de langage, recherche documentaire et validation humaine.
 
-[Pré-contrôle des appels d’offres](https://github.com/MedByteSystems/TenderGuard-AI) · [Diagnostic Windows](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT) · [Prévision des flux de vélos](https://github.com/MedByteSystems/SmartBike-Lakehouse) · [Révision sur PDF](https://github.com/MedByteSystems/Rag-learning-assistant) · [Pilotage des ventes et des achats](https://github.com/MedByteSystems/Enterprise-operational-data-intelligence-platform)
+## Cinq projets à explorer
 
-## Compétences techniques
+| Question de départ | Projet | Exemple à consulter |
+| --- | --- | --- |
+| Comment repérer un montant incohérent avant de déposer une offre ? | [TenderGuard AI](https://github.com/MedByteSystems/TenderGuard-AI) | [Un écart de 700 MAD, puis sa correction](https://github.com/MedByteSystems/TenderGuard-AI/blob/main/test_review.py) |
+| Pourquoi une impression reste-t-elle bloquée et quelle action autoriser ? | [ARI · Diagnostic Windows](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT) | [Dix scénarios de diagnostic](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT/blob/main/AIMS/evaluation.py) |
+| Combien de vélos déplacer avant la prochaine pointe ? | [SmartBike](https://github.com/MedByteSystems/SmartBike-Lakehouse) | [Calcul d’un transfert entre deux stations](https://github.com/MedByteSystems/SmartBike-Lakehouse#une-décision-expliquée-en-chiffres) |
+| Comment vérifier une réponse générée à partir d’un cours ? | [RAG Scholar](https://github.com/MedByteSystems/Rag-learning-assistant) | [Réponse avec ses références](https://github.com/MedByteSystems/Rag-learning-assistant/blob/main/rag-learning-assistant/docs/images/rag-answer.png) |
+| Comment rapprocher ventes et achats sans compter deux fois les mêmes opérations ? | [EODIP](https://github.com/MedByteSystems/Enterprise-operational-data-intelligence-platform) | [Tableau de bord Power BI](https://github.com/MedByteSystems/Enterprise-operational-data-intelligence-platform/blob/main/docs/images/EODIP_Sales_SupplyChain_Dashboard.png.png) |
 
-| Domaine | Compétences et outils |
-| --- | --- |
-| IA générative | LLM, RAG, systèmes multi-agents, LangChain, LangGraph, Qdrant, Ollama, OCR |
-| Data Engineering et automatisation | Python, SQL, ETL, PostgreSQL, MySQL, Spark, Kafka, Delta Lake, Airflow |
-| Machine Learning et MLOps | Spark MLlib, scikit-learn, MLflow, Docker, Grafana |
-| Développement et BI | FastAPI, PHP, Laravel, Git, Streamlit, Microsoft Power BI, DAX |
+## Projets techniques
+
+### [TenderGuard AI · Système RAG d’audit et de pré-contrôle des appels d’offres](https://github.com/MedByteSystems/TenderGuard-AI)
+
+Une pièce peut être présente dans le dossier et rester impossible à vérifier. Une équipe de réponse doit distinguer ce cas d’un document réellement absent et savoir quelle clause relire.
+
+J’ai associé la recherche de clauses avec LangChain et Qdrant à des contrôles explicites des justificatifs et des montants. Le préparateur corrige une pièce, puis le validateur compare les versions et consulte les extraits d’origine. Sur un dossier de test, le système a signalé **quatre non-conformités critiques**. Le [test public](https://github.com/MedByteSystems/TenderGuard-AI/blob/main/test_review.py) reproduit l’une de ces situations, un écart de **700 MAD**.
+
+### [ARI · Assistant multi-agents pour le diagnostic Windows](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT)
+
+Deux utilisateurs peuvent signaler la même panne d’impression alors que le service est arrêté chez l’un et fonctionne chez l’autre. Le technicien doit pouvoir justifier chaque intervention.
+
+J’ai orchestré avec LangGraph des agents qui recueillent des observations système et réseau. Le technicien valide l’action proposée avant son exécution. Le [test de basculement](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT/blob/main/AIMS/test_routage_relais.py) simule deux indisponibilités d’API et le relais par un modèle local via Ollama.
+
+### [SmartBike · Plateforme Data Lakehouse et prédiction de flux en temps réel](https://github.com/MedByteSystems/SmartBike-Lakehouse)
+
+Lorsqu’une station se vide, déplacer des vélos depuis une autre peut simplement déplacer la pénurie. La décision dépend à la fois des places libres, du stock actuel et de la demande attendue.
+
+J’ai combiné les historiques de trajets et les relevés transmis par MySQL, Debezium et Kafka. Spark MLlib estime les flux à **30 minutes**. Streamlit présente les transferts proposés. Le [calcul de référence sur 78 277 trajets synthétiques](https://github.com/MedByteSystems/SmartBike-Lakehouse/blob/main/docs/baseline_demo.json) utilise la moyenne historique. Le [modèle Random Forest](https://github.com/MedByteSystems/SmartBike-Lakehouse/blob/main/src/batch.py) est évalué séparément dans MLflow.
+
+### [RAG Scholar · Assistant de révision sur PDF](https://github.com/MedByteSystems/Rag-learning-assistant)
+
+Une explication de cours est plus facile à vérifier quand l’étudiant peut remonter au passage utilisé. L’assistant recherche les extraits dans ChromaDB, puis Ollama génère une réponse, un résumé ou un quiz. L’interface regroupe les références par fichier et page.
+
+[Exemple de réponse](https://github.com/MedByteSystems/Rag-learning-assistant/blob/main/rag-learning-assistant/docs/images/rag-answer.png) · [Routage des demandes](https://github.com/MedByteSystems/Rag-learning-assistant/blob/main/rag-learning-assistant/backend/agents/router.py) · [Installation](https://github.com/MedByteSystems/Rag-learning-assistant#installation)
 
 ## Expériences professionnelles
 
 ### PERFECT IPP · Stage en Data Engineering
 
 **Casablanca, juin – septembre 2026**
+
+Une même référence produit peut apparaître sur plusieurs ventes et plusieurs achats. Pour éviter les doubles comptages dans Power BI, la [vue de suivi logistique](https://github.com/MedByteSystems/Enterprise-operational-data-intelligence-platform/blob/main/sql/bi/vw_supply_chain_performance.sql) agrège ces opérations séparément avant de les rapprocher.
 
 J’ai automatisé l’intégration de six fichiers CSV dans PostgreSQL avec Python et SQL. Le pipeline détecte les doublons, les valeurs manquantes et les références invalides avant de charger les données dans un entrepôt en étoile à cinq dimensions et deux tables de faits.
 
@@ -45,35 +72,14 @@ J’ai développé une application de suivi des incidents en PHP et Laravel. Un 
 
 J’ai développé des interfaces React et des API REST avec Laravel pour gérer les stocks et les commandes.
 
-## Projets techniques
+## Compétences techniques
 
-### [TenderGuard AI · Système RAG d’audit et de pré-contrôle des appels d’offres](https://github.com/MedByteSystems/TenderGuard-AI)
-
-Pour faciliter la revue d’un dossier, j’ai associé la recherche de clauses avec LangChain et Qdrant à des contrôles explicites sur les justificatifs et les montants. Le préparateur peut corriger une pièce, puis le validateur compare les versions et consulte les extraits d’origine.
-
-Sur un dossier de test, le système a signalé **quatre non-conformités critiques**, dont un écart de **700 MAD**.
-
-[Reproduire l’écart de 700 MAD sur un document Word fictif](https://github.com/MedByteSystems/TenderGuard-AI/blob/main/test_review.py) · [Guide de prise en main](https://github.com/MedByteSystems/TenderGuard-AI/blob/main/GUIDE.fr.md)
-
-### [ARI · Assistant multi-agents pour le diagnostic Windows](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT)
-
-J’ai orchestré avec LangGraph des agents qui analysent les données système et réseau. L’application FastAPI présente les éléments du diagnostic au technicien, qui valide chaque intervention. En cas d’indisponibilité des API distantes, un modèle local via Ollama peut prendre le relais.
-
-[Examiner les dix scénarios de diagnostic](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT/blob/main/AIMS/evaluation.py) · [Voir le test de basculement simulé](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT/blob/main/AIMS/test_routage_relais.py)
-
-### [SmartBike · Plateforme Data Lakehouse & Prédiction de Flux en Temps Réel](https://github.com/MedByteSystems/SmartBike-Lakehouse)
-
-J’ai combiné les historiques de trajets avec les variations de disponibilité transmises par MySQL, Debezium et Kafka. Spark traite ces données dans Delta Lake, Airflow orchestre les traitements et Great Expectations contrôle leur qualité.
-
-Un modèle Random Forest sous Spark MLlib prévoit les flux **à 30 minutes**. MLflow suit les expérimentations et Streamlit affiche les transferts recommandés.
-
-[Voir les résultats de la moyenne historique sur 78 277 trajets synthétiques](https://github.com/MedByteSystems/SmartBike-Lakehouse/blob/main/docs/baseline_demo.json) · [Examiner le modèle Spark MLlib](https://github.com/MedByteSystems/SmartBike-Lakehouse/blob/main/src/batch.py)
-
-### [RAG Scholar · Assistant de révision sur PDF](https://github.com/MedByteSystems/Rag-learning-assistant)
-
-Ce projet complémentaire permet de vérifier la réponse d’un modèle local à partir du document d’origine. ChromaDB retrouve les passages et Ollama génère la réponse. Lorsque plusieurs passages proviennent de la même page, le système regroupe les références par fichier et par numéro de page.
-
-[Exemple de réponse](https://github.com/MedByteSystems/Rag-learning-assistant/blob/main/rag-learning-assistant/docs/images/rag-answer.png) · [Routage des demandes](https://github.com/MedByteSystems/Rag-learning-assistant/blob/main/rag-learning-assistant/backend/agents/router.py#L44) · [Installation](https://github.com/MedByteSystems/Rag-learning-assistant#installation)
+| Domaine | Compétences et outils |
+| --- | --- |
+| IA générative | LLM, RAG, systèmes multi-agents, LangChain, LangGraph, Qdrant, Ollama, OCR |
+| Data Engineering et automatisation | Python, SQL, ETL, PostgreSQL, MySQL, Spark, Kafka, Delta Lake, Airflow |
+| Machine Learning et MLOps | Spark MLlib, scikit-learn, MLflow, Docker, Grafana |
+| Développement et BI | FastAPI, PHP, Laravel, Git, Streamlit, Microsoft Power BI, DAX |
 
 ## Formation
 
