@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Suivi des incidents · Démonstration</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef3f5;color:#142e3a;font:16px/1.45 "Segoe UI",Arial,sans-serif}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;font-weight:600;padding:10px 15px;border-radius:8px}button:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #eaaa4a;outline-offset:3px}button:hover{background:#dbe9eb}header{background:#102d39;color:white}header div,main{width:min(1110px,92%);margin:auto}header div,.flex,.actions,.row{display:flex;align-items:center;justify-content:space-between;gap:14px}header div{height:72px}header strong{font-size:19px;letter-spacing:-.3px;display:flex;align-items:center;gap:12px}header span{color:#c4dfdf;font-size:14px;margin-left:auto}header span:before{content:"";display:inline-block;background:#67dbbc;width:8px;height:8px;border-radius:100%;margin-right:8px}header button{font-size:14px;border:1px solid #496573}header button:hover{background:#234753}main{padding:35px 0 24px}h1,h2,h3,p{margin:0}h1{font-size:clamp(24px,3vw,35px);letter-spacing:-1px;line-height:1.19}h2{font-size:21px;letter-spacing:-.35px}h3{font-size:15px}small,.muted,footer{color:#506a78}.tag,.ref,.micro{font-size:12px;letter-spacing:1.3px;text-transform:uppercase;font-weight:700}.ref{color:#067266;display:block;margin-bottom:7px;font-family:monospace;font-size:14px}.tag{background:#fce9d9;color:#914718;padding:7px 12px;border-radius:7px;letter-spacing:.55px}.tag[data-level=Normale]{background:#dce8fc;color:#2c527e}.tag[data-level=Basse]{background:#dae7e8;color:#44646c}nav{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:29px 0}nav button{display:flex;align-items:center;gap:10px;padding:4px 0;color:#5a707b;font-size:16px}nav button:hover{background:transparent;text-decoration:underline}nav button[aria-current]{color:#00695c}nav button b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#fff;border:1px solid #c5d4da;font-size:14px}nav button[aria-current] b,.solid{background:#006f60;color:white;border-color:#006f60}nav button[aria-current] b{box-shadow:0 0 0 4px #cee7e2}nav button.done b{background:#d4ebe5;border-color:#bddfd7;color:#01685e}nav i{height:2px;background:#cad9de;flex:1}nav i.done{background:#69b4a8}.grid{display:grid;grid-template-columns:1fr 1.15fr;gap:22px;align-items:stretch}.panel{background:white;border:1px solid #dae5e9;border-radius:15px;padding:25px 28px;box-shadow:0 3px 5px #132f3c05}.panelHead{display:flex;align-items:center;gap:10px;margin-bottom:19px}.panelHead svg{color:#007965}.meta{display:grid;grid-template-columns:1fr 1fr;gap:17px 12px;padding:18px 0;margin:0 0 18px;border-block:1px solid #e3e9ee}.meta small,.meta b{display:block;overflow-wrap:anywhere}.meta small{margin-bottom:3px}.meta b{font-size:15px}.desc{margin:4px 0 16px;font-size:15px;overflow-wrap:anywhere;color:#425d69}.micro{color:#007561;letter-spacing:1px;display:block;margin-bottom:6px}.what{font-size:15px;margin:6px 0 16px;line-height:1.55}label{font-weight:600;font-size:14px;display:block;margin-bottom:14px}input,select,textarea{background:white;font-size:15px;display:block;margin-top:6px;border:1px solid #bdced6;width:100%;font-weight:400;border-radius:8px;padding:10px 12px}textarea{resize:vertical;min-height:78px}.actions{border-top:1px solid #e1eaee;padding-top:17px;margin-top:auto}.solid{padding:11px 18px}.solid:hover{background:#034f49}.prev{padding-left:4px;color:#405e69}#step{display:flex;flex-direction:column}#entry{flex:1}.hint{border-left:3px solid #2c9b85;background:#edf8f5;padding:11px 14px;font-size:14px;color:#255950;border-radius:0 6px 6px 0}.history{margin-top:20px}summary{font-weight:600;cursor:pointer;color:#365966}li{padding:5px 0;overflow-wrap:anywhere}footer{font-size:13px;margin-top:20px;border-top:1px solid #d2e0e5;padding:13px 0 0;display:flex;justify-content:space-between;gap:10px}.sr{position:absolute;clip:rect(0,0,0,0)}.check{display:flex;align-items:center;gap:10px}.check input{width:18px;height:18px;accent-color:#007263;margin:0}#summary{display:none}
+@media(max-width:810px){.grid{grid-template-columns:1fr}.panel{padding:20px}header span{display:none}nav button{font-size:13px;flex-direction:column;gap:6px}nav{gap:6px}nav i{margin-top:-22px}.flex{flex-wrap:wrap}footer{flex-wrap:wrap}header strong{font-size:16px}header button{font-size:13px;padding:7px}main{padding-top:22px}.actions{font-size:14px}.solid{padding-inline:12px}.tag{font-size:11px}nav button b{width:28px;height:28px}}
+@media(max-width:440px){nav button{font-size:11px}nav{gap:2px}nav i{min-width:4px}.meta{column-gap:8px}.panel{padding:16px}.meta b{font-size:14px}nav button{padding-inline:0}.actions{gap:6px}}
+@media print{header,nav,.actions,.history,#step{display:none}#summary{display:block;margin-top:20px}.grid{display:block}body{background:white}footer{font-size:11px}.panel{break-inside:avoid}}
+header strong,.panelHead,nav button,nav{gap:0}header svg,.panelHead svg,nav button b{margin-right:10px}header span{margin-right:14px}header div{gap:0}nav i{margin:0 13px}.check input{margin-right:8px}.check{gap:0}
+@media(max-width:810px){nav button b{margin:0 0 5px}nav i{margin:-20px 5px 0}}
+@media(max-width:440px){nav i{margin:-20px 2px 0}header svg{width:23px;margin-right:6px}}
+</style>
+<header><div><strong><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="9" fill="#8BE4CA"/><path d="M6 17h5l3-8 4 14 3-6h5" stroke="#163744" stroke-width="2.5" stroke-linejoin="round"/></svg>Suivi des incidents</strong><span>Données fictives</span><button id="reset">Réinitialiser</button></div></header>
+<main>
+<section class="flex"><div><span class="ref">INC-024 &nbsp; / &nbsp; Site Atlas</span><h1>Borne d’accueil hors ligne</h1></div><span class="tag" id="priority">Urgence haute</span></section>
+<nav aria-label="Explorer les quatre étapes"></nav>
+<section class="grid">
+<article class="panel">
+<div class="panelHead"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="4" width="14" height="17" rx="2"/><rect x="9" y="2" width="6" height="5" rx="1" fill="white"/><path d="M9 12h6M9 16h4"/></svg><h2>Fiche de signalement</h2></div>
+<div class="meta">
+<div><small>Équipement</small><b>Borne A · Hall 1</b></div><div><small>Référence matériel</small><b>DEMO-204</b></div>
+<div><small>Déclaré par</small><b>Agent du site Atlas</b></div><div><small>Incident constaté à</small><b>08 h 15</b></div>
+</div>
+<h3>Symptôme observé</h3><p class="desc" id="symptom"></p>
+<h3>Premières vérifications</h3><p class="desc">La borne est alimentée. Le poste voisin fonctionne sur le même réseau.</p>
+<div class="hint" id="hint"></div>
+</article>
+<form class="panel" id="step">
+<div id="entry"></div>
+<div class="actions"><button class="prev" id="back" type="button">← Retour</button><button class="solid" id="next">Continuer →</button></div>
+</form>
+</section>
+<details class="history"><summary>Historique de l’exemple</summary><ol id="log"></ol></details>
+<section id="summary"><h2>Compte rendu de démonstration</h2><ol id="paper"></ol></section>
+<footer><span>Mohammed Mouhajer &nbsp; / &nbsp; Projet de stage · Omega Ingenieros</span><span>Simulation locale · Aucune donnée envoyée</span></footer>
+<p class="sr" role="status" id="status"></p>
+</main>
+<script>
+'use strict';
+const byId=id=>document.getElementById(id);
+const stages=['Soumise','Ouverte','En cours','Clôturée'];
+const roles=['Agent déclarant','Équipe technique','Équipe technique','Équipe technique'];
+const titles=['Décrire l’incident','Confirmer la prise en charge','Préparer la résolution','Vérifier la clôture'];
+const help=['Vérifiez le symptôme et la priorité avant de transmettre la fiche à l’équipe technique.','Évaluez la priorité demandée et précisez la première action prévue pour ce site.','Précisez la couverture du matériel et le plan d’intervention avant le contrôle final.','Lisez le résultat de l’intervention et confirmez le retour au service avant de finaliser le rapport.'];
+const hints=['Le site conserve la référence INC-024 pour suivre la demande.','Le déclarant reçoit un accusé de réception dans le scénario.','Le site peut suivre la prise en charge et consulter le plan proposé.','Le dossier reste consultable dans l’historique du site.'];
+const labels=['Confirmer le signalement →','Enregistrer la prise en charge →','Valider le diagnostic →','Confirmer et voir le bilan →'];
+const initial={urgency:'Haute',symptom:'Depuis ce matin, la borne ne se connecte plus. Les visiteurs doivent passer par l’accueil.',accept:'Priorité confirmée',receipt:'Intervention sur la borne A. Vérifier le raccordement local.',cover:'Sous garantie',plan:'Contrôler le câble réseau de la borne, remplacer le connecteur défectueux puis tester une session.',result:'Connecteur remplacé. Une session de test a été validée avec le site.'};
+let state={...initial}, current=0, finished=false;
+function field(key,label,opts){
+ const wrapper=document.createElement('label');wrapper.textContent=label;
+ const el=document.createElement(opts?'select':'textarea');el.name=key;
+ if(opts){for (const option of opts)el.add(new Option(option,option));}else{el.rows=3;el.maxLength=320;}
+ el.value=state[key];el.required=true;
+ el.oninput=()=>{state[key]=el.value;el.setCustomValidity(el.value.trim()?'':'Renseignez ce champ.');sync()};
+ wrapper.append(el);byId('entry').append(wrapper);
+}
+function line(tag,cls,txt){const n=document.createElement(tag);n.className=cls;n.textContent=txt;byId('entry').append(n)}
+function sync(){
+ byId('symptom').textContent=state.symptom;
+ byId('priority').textContent='Urgence '+state.urgency.toLowerCase();
+ byId('priority').dataset.level=state.urgency;
+ const events=['Signalement · '+state.symptom,'Réception · '+state.accept+' — '+state.receipt,'Diagnostic · '+state.cover+' — '+state.plan,'Résolution · '+state.result];
+ for(const id of ['log','paper']){
+   const list=byId(id);list.textContent='';
+   for(const txt of events.slice(0,current+1)){const li=document.createElement('li');li.textContent=txt;list.append(li)}
+ }
+}
+function render(){
+ const nav=document.querySelector('nav');nav.textContent='';
+ stages.forEach((name,i)=>{
+  if(i){let gap=document.createElement('i');if(i<=current)gap.className='done';nav.append(gap)}
+  const btn=document.createElement('button'),n=document.createElement('b');
+  n.textContent=i<current?'✓':i+1;btn.append(n,name);btn.type='button';
+  btn.onclick=()=>{current=i;finished=false;render()};
+  if(i===current)btn.setAttribute('aria-current','step');if(i<current)btn.className='done';nav.append(btn)
+ });
+ byId('hint').textContent=hints[current];byId('entry').textContent='';
+ line('span','micro',roles[current]);line('h2','',finished?'Intervention confirmée':titles[current]);
+ line('p','muted what',finished?'La fiche est prête à imprimer. Vous pouvez aussi l’enregistrer en PDF depuis la fenêtre d’impression.':help[current]);
+ if(finished){line('p','desc',state.result);line('div','hint','INC-024 · Dossier fictif clôturé. Consultez l’historique pour revoir les étapes.')}
+ else if(current===0){field('urgency','Niveau d’urgence',['Haute','Normale','Basse']);field('symptom','Description du symptôme')}
+ else if(current===1){field('accept','Évaluation de l’urgence',['Priorité confirmée','Priorité à réexaminer']);field('receipt','Observations à la réception')}
+ else if(current===2){field('cover','Garantie de l’équipement',['Sous garantie','Hors garantie']);field('plan','Plan d’intervention')}
+ else{field('result','Résultat du contrôle');let l=document.createElement('label');l.className='check';let c=document.createElement('input');c.type='checkbox';c.required=true;l.append(c,'Le site a confirmé le retour au service.');byId('entry').append(l)}
+ byId('back').style.visibility=current===0?'hidden':'visible';byId('next').textContent=finished?'Imprimer le bilan':labels[current];byId('status').textContent=finished?'Bilan disponible':titles[current];sync();
+}
+byId('step').onsubmit=e=>{e.preventDefault();if(finished){window.print();return}if(current===3)finished=true;else current++;render()};
+byId('back').onclick=()=>{if(finished)finished=false;else current=Math.max(0,current-1);render()};
+byId('reset').onclick=()=>{state={...initial};current=0;finished=false;document.querySelector('details').open=false;render()};render();
+</script>
+</html>

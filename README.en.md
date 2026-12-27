@@ -1,68 +1,41 @@
-# Mohammed Mouhajer
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MedByteSystems/MedByteSystems/main/assets/header.svg" width="100%" alt="Mohammed Mouhajer — Generative AI, automation and software development">
+</p>
 
-**Generative AI & Automation | LLMs, RAG, AI Agents & Data Engineering**
+<p align="center">
+  Casablanca, Morocco &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/mohammed-mouhajer-48053b2a8/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:mouhajermed02@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://github.com/MedByteSystems">Français</a>
+</p>
 
-[Portfolio en français](https://github.com/MedByteSystems/MedByteSystems/blob/main/README.md) · [LinkedIn](https://www.linkedin.com/in/mohammed-mouhajer-48053b2a8/) · [mouhajermed02@gmail.com](mailto:mouhajermed02@gmail.com) · Casablanca, Morocco
+I build software that helps teams review documents, diagnose faults and track repairs. I want users to be able to trace a recommendation back to the evidence behind it.
 
-I’m a final-year engineering student at **EMSI Casablanca** specializing in AI, Data and Cloud. I use Python to match documents to requirements, help technicians diagnose system issues and check the quality of data before it reaches a dashboard.
+## Generative AI and automation
 
-**Available for a six-month final-year internship (PFE) starting in March 2027.**
+**[TenderGuard AI](https://github.com/MedByteSystems/TenderGuard-AI/blob/main/README.en.md)** &nbsp; · &nbsp; Python, LangChain, Qdrant, OCR  
+Which document needs correcting before a bid goes out? TenderGuard pairs tender clauses with supporting evidence and shows the reviewer how a total was calculated. [Reproduce a 700 MAD discrepancy](https://github.com/MedByteSystems/TenderGuard-AI/blob/main/test_review.py)
 
-## Engineering projects
+**[ARI · Windows diagnostics](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT/blob/main/README.en.md)** &nbsp; · &nbsp; FastAPI, LangGraph, Ollama  
+When a print job stalls, agents check the workstation before suggesting an intervention. A technician decides whether to proceed. [Inspect the simulated failover to a local model](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT/blob/main/AIMS/test_routage_relais.py)
 
-### [TenderGuard AI · Document review for tenders](https://github.com/MedByteSystems/TenderGuard-AI/blob/main/README.en.md)
+**[RAG Scholar](https://github.com/MedByteSystems/Rag-learning-assistant/blob/main/README.en.md)** &nbsp; · &nbsp; Ollama, ChromaDB, FastAPI  
+A local study assistant retrieves course passages, cites PDF pages and prepares practice quizzes. [See an answer with sources](https://github.com/MedByteSystems/Rag-learning-assistant/blob/main/rag-learning-assistant/docs/images/rag-answer.png)
 
-A bid reviewer needs to tell a missing certificate from an unreadable scan. A corrected document also needs to remain traceable to the right revision.
+## Inside an internship project
 
-I paired clause retrieval in LangChain and Qdrant with explicit checks on supporting documents and financial totals. Reviewers can trace findings to the source and compare revisions before approval.
+### [Omega · From incident report to verified recovery](https://github.com/MedByteSystems/MedByteSystems/blob/main/projects/omega/README.en.md)
 
-A test submission surfaced **four critical issues**, including a **700 MAD** discrepancy.
+A reception terminal goes offline. The person taking over the desk needs to know what has already been tried and how to confirm the service works again. At **Omega Ingenieros**, I worked on a Laravel application that keeps this information in a single case file.
 
-[Reproduce the 700 MAD discrepancy in a synthetic Word file](https://github.com/MedByteSystems/TenderGuard-AI/blob/main/test_review.py) · [Source retrieval](https://github.com/MedByteSystems/TenderGuard-AI/blob/main/backend/recherche.py)
+[![Illustrative terminal incident with the original report and intervention plan](https://raw.githubusercontent.com/MedByteSystems/MedByteSystems/main/projects/omega/etape-3.png)](https://github.com/MedByteSystems/MedByteSystems/blob/main/projects/omega/README.en.md)
 
-### [ARI · Windows diagnostics with human approval](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT/blob/main/README.en.md)
+*Standalone simulation with fictional data. The internship application remains private.*
 
-Two people can report the same printing problem while only one machine has a stopped service. The technician needs evidence before authorizing an action.
+[View the four steps](https://github.com/MedByteSystems/MedByteSystems/blob/main/projects/omega/README.en.md) &nbsp; · &nbsp; [Try the offline demo](https://github.com/MedByteSystems/MedByteSystems/blob/main/projects/omega/README.en.md#try-the-example) &nbsp; · &nbsp; [Simulation source](https://github.com/MedByteSystems/MedByteSystems/blob/main/projects/omega/demo.html)
 
-I used FastAPI and LangGraph to coordinate agents that analyze system and network observations. A technician approves each intervention. If remote providers fail, the workflow can switch to a local model via Ollama.
+## Applications and data
 
-[Explore ten diagnostic scenarios](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT/blob/main/AIMS/evaluation.py) · [Inspect the simulated failover test](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT/blob/main/AIMS/test_routage_relais.py)
-
-### [SmartBike · Forecasting bike station demand](https://github.com/MedByteSystems/SmartBike-Lakehouse/blob/main/README.en.md)
-
-A dispatcher needs to move bikes before rush hour without creating a shortage at the pickup station. The number of bikes available now only tells part of the story.
-
-I combined station updates from MySQL, Debezium and Kafka with historical trips in Spark and Delta Lake. A Spark MLlib Random Forest forecasts net flow **30 minutes ahead**. Operators review suggested transfers in Streamlit. Airflow orchestrates the pipeline, Great Expectations checks data quality and MLflow tracks experiments.
-
-[View the historical mean benchmark on 78,277 synthetic trips](https://github.com/MedByteSystems/SmartBike-Lakehouse/blob/main/docs/baseline_demo.json) · [Inspect the Spark MLlib model](https://github.com/MedByteSystems/SmartBike-Lakehouse/blob/main/src/batch.py)
-
-## Two more projects to explore
-
-| Project | What you can verify |
-| --- | --- |
-| [RAG Scholar](https://github.com/MedByteSystems/Rag-learning-assistant/blob/main/README.en.md) | How can a student check a generated answer against a course? [See a sample answer](https://github.com/MedByteSystems/Rag-learning-assistant/blob/main/rag-learning-assistant/docs/images/rag-answer.png) and [inspect how the agent cites PDF pages](https://github.com/MedByteSystems/Rag-learning-assistant/blob/main/rag-learning-assistant/backend/agents/rag_agent.py#L165-L187). Ollama runs the models locally and ChromaDB retrieves the relevant passages. |
-| [EODIP](https://github.com/MedByteSystems/Enterprise-operational-data-intelligence-platform/blob/main/README.en.md) | How can analysts reconcile sales and purchases without double counting? Follow the [Python pipeline](https://github.com/MedByteSystems/Enterprise-operational-data-intelligence-platform/blob/main/run_pipeline.py#L10-L16) from CSV ingestion to [SQL integrity checks](https://github.com/MedByteSystems/Enterprise-operational-data-intelligence-platform/blob/main/src/validation/validate_pipeline.py#L77-L101) and the [Power BI dashboard](https://github.com/MedByteSystems/Enterprise-operational-data-intelligence-platform/blob/main/docs/images/EODIP_Sales_SupplyChain_Dashboard.png.png). |
-
-## Internship experience
-
-**PERFECT IPP · Data Engineering**
-
-Casablanca, June – September 2026
-
-A product can appear in several sales and purchases. The [supply chain view](https://github.com/MedByteSystems/Enterprise-operational-data-intelligence-platform/blob/main/sql/bi/vw_supply_chain_performance.sql) aggregates each side separately before joining the results.
-
-I automated ingestion from six CSV files into PostgreSQL and modeled a warehouse with five dimensions and two fact tables. The cleaned synthetic dataset contains **98,315 sales** and **19,646 purchases**. The [EODIP dashboard](https://github.com/MedByteSystems/Enterprise-operational-data-intelligence-platform/blob/main/docs/images/EODIP_Sales_SupplyChain_Dashboard.png.png) tracks seven indicators, including late deliveries.
-
-**Omega Ingenieros · Software Engineering**
-
-Rabat, July – September 2025
-
-I built an incident tracking application with PHP and Laravel, including a dashboard and CSV export.
-
-**EKM · Application Development**
-
-Casablanca, March – April 2024
-
-I developed React interfaces and Laravel REST APIs for inventory and order management.
-
-[Compétences techniques](https://github.com/MedByteSystems/MedByteSystems/blob/main/README.fr.md#compétences-techniques) · [Formation](https://github.com/MedByteSystems/MedByteSystems/blob/main/README.fr.md#formation) · [Langues](https://github.com/MedByteSystems/MedByteSystems/blob/main/README.fr.md#langues)
+| Project | What to explore | Technologies |
+| --- | --- | --- |
+| [EODIP · PERFECT IPP internship](https://github.com/MedByteSystems/Enterprise-operational-data-intelligence-platform/blob/main/README.en.md) | Compare purchases and sales without double counting. [Dashboard](https://github.com/MedByteSystems/Enterprise-operational-data-intelligence-platform/blob/main/docs/images/EODIP_Sales_SupplyChain_Dashboard.png.png) | Python, PostgreSQL, Power BI |
+| [SmartBike](https://github.com/MedByteSystems/SmartBike-Lakehouse/blob/main/README.en.md) | Anticipate shortages 30 minutes ahead. [Transfer logic](https://github.com/MedByteSystems/SmartBike-Lakehouse/blob/main/src/common.py) | Spark, Kafka, Delta Lake, MLflow |
+| [Workforce management](https://github.com/MedByteSystems/gestion_employes) | Connect attendance records, leave requests and team schedules. | Laravel, MySQL, Blade |
+| [QuoteVault](https://github.com/MedByteSystems/Projet-de-fin-de-module-React-Native) | Revisit saved quotes on mobile, even offline. | React Native, Expo, SQLite |
