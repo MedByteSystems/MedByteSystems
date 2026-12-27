@@ -2,15 +2,15 @@
 
 **IA générative et automatisation | LLM, RAG, agents IA et Data Engineering**
 
-Casablanca, Maroc · [LinkedIn](https://www.linkedin.com/in/mohammed-mouhajer-48053b2a8/) · [mouhajermed02@gmail.com](mailto:mouhajermed02@gmail.com) · [English](https://github.com/MedByteSystems)
+Casablanca, Maroc · [LinkedIn](https://www.linkedin.com/in/mohammed-mouhajer-48053b2a8/) · [mouhajermed02@gmail.com](mailto:mouhajermed02@gmail.com) · [English](https://github.com/MedByteSystems/MedByteSystems/blob/main/README.en.md)
 
 **Disponible pour un stage de fin d’études de six mois à partir de mars 2027.**
 
 ## Profil
 
-Élève ingénieur en dernière année à l’EMSI Casablanca, je développe des applications d’IA générative en Python. Mes projets portent sur la recherche de justificatifs dans des documents, la validation humaine des actions proposées par des agents et le contrôle de la qualité des données.
+Élève ingénieur en dernière année à l’EMSI Casablanca, spécialisé en intelligence artificielle, data et cloud, je développe en Python des applications qui combinent recherche documentaire, modèles de langage et automatisation. Je travaille aussi sur la qualité des données, de leur collecte à leur exploitation dans des modèles prédictifs et des tableaux de bord.
 
-Le code de [RAG Scholar montre comment citer les pages d’un PDF](https://github.com/MedByteSystems/Rag-learning-assistant/blob/main/rag-learning-assistant/backend/agents/rag_agent.py#L165-L187). Celui d’[EODIP montre comment détecter les ventes sans produit associé](https://github.com/MedByteSystems/Enterprise-operational-data-intelligence-platform/blob/main/src/validation/validate_pipeline.py#L90-L101).
+[Pré-contrôle des appels d’offres](https://github.com/MedByteSystems/TenderGuard-AI) · [Diagnostic Windows](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT) · [Prévision des flux de vélos](https://github.com/MedByteSystems/SmartBike-Lakehouse) · [Révision sur PDF](https://github.com/MedByteSystems/Rag-learning-assistant) · [Pilotage des ventes et des achats](https://github.com/MedByteSystems/Enterprise-operational-data-intelligence-platform)
 
 ## Compétences techniques
 
@@ -57,7 +57,7 @@ Sur un dossier de test, le système a signalé **quatre non-conformités critiqu
 
 ### [ARI · Assistant multi-agents pour le diagnostic Windows](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT)
 
-J’ai orchestré avec LangGraph des agents qui analysent les données système et réseau. L’API FastAPI présente les éléments du diagnostic au technicien, qui valide chaque intervention. En cas d’indisponibilité des API distantes, un modèle local via Ollama peut prendre le relais.
+J’ai orchestré avec LangGraph des agents qui analysent les données système et réseau. L’application FastAPI présente les éléments du diagnostic au technicien, qui valide chaque intervention. En cas d’indisponibilité des API distantes, un modèle local via Ollama peut prendre le relais.
 
 [Examiner les dix scénarios de diagnostic](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT/blob/main/AIMS/evaluation.py) · [Voir le test de basculement simulé](https://github.com/MedByteSystems/Agent-autonome-de-r-solution-d-incidents-IT/blob/main/AIMS/test_routage_relais.py)
 
@@ -73,7 +73,7 @@ Un modèle Random Forest sous Spark MLlib prévoit les flux **à 30 minutes**. M
 
 Ce projet complémentaire permet de vérifier la réponse d’un modèle local à partir du document d’origine. ChromaDB retrouve les passages et Ollama génère la réponse. Lorsque plusieurs passages proviennent de la même page, le système regroupe les références par fichier et par numéro de page.
 
-[Exemple de réponse](https://github.com/MedByteSystems/Rag-learning-assistant/blob/main/rag-learning-assistant/docs/images/rag-answer.png) · [Routage des demandes](https://github.com/MedByteSystems/Rag-learning-assistant/blob/main/rag-learning-assistant/backend/agents/router.py#L44) · [Installation](https://github.com/MedByteSystems/Rag-learning-assistant#run-locally)
+[Exemple de réponse](https://github.com/MedByteSystems/Rag-learning-assistant/blob/main/rag-learning-assistant/docs/images/rag-answer.png) · [Routage des demandes](https://github.com/MedByteSystems/Rag-learning-assistant/blob/main/rag-learning-assistant/backend/agents/router.py#L44) · [Installation](https://github.com/MedByteSystems/Rag-learning-assistant#installation)
 
 ## Formation
 
